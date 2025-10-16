@@ -1,0 +1,657 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans';
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+html{
+    font-size: clamp(1rem, 1vh, 1.5rem);
+}
+
+nav{
+    width: 100%;
+    background:linear-gradient(124.64deg, #027dfd, #833ef2);
+    display: flex;
+    padding: 1rem;
+    justify-content: center;
+    font-size: 0.9rem;
+    color: white;
+}
+
+.nav1{
+    padding: 1.5rem;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero {
+    width: 100%;
+}
+
+.hero1 {
+    width: 100%;
+    padding: 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hero1 img{
+    width: 100%;
+    padding: 0.5rem o.5rem;
+    
+}
+.hero-text{
+    width: 100%;
+    
+}
+
+.hero-text h1{
+    width: 100%;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+.hero-part{
+    width: 100%;
+    /* background-color: violet; */
+}
+.hero-part h1{
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 3rem 3rem;
+
+}
+
+.hero-second{
+    width: 100%;
+    padding: 1rem 1rem;
+}
+.hero-sec {
+    width: 100%;
+    border-top: 0.3rem solid grey;
+}
+
+.hero-sec h1{
+    font-size: 1.8rem;
+    padding-top: 1rem;
+}
+.hero-sec h4{
+    font-size: 1.2rem;
+    padding-top: 1rem;
+    font-weight: 100;
+}
+
+.hero-sec-img img{
+    width: 100%;
+    padding: 0.5rem 0.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.hero-third {
+    width: 100%;
+}
+.hero-third-1 {
+    width: 100%;
+}
+.hero-third-1 img{
+    width: 100%;
+    padding: 0.5rem 0.5rem;
+}
+.hero-third-2 h2{
+    padding-top: 1rem;
+    font-size: 1.5rem;
+    font-weight: 300;
+}
+.hero-third-2 h1{
+    padding-top: 1rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+.hero-third-2 h3{
+    padding-top: 1rem;
+    font-size: 1.3rem;
+    font-weight: 100;
+    padding-bottom: 1rem;
+}
+.hero-third-1 h3{
+    width: 100%;
+}
+.btn button{
+    padding: 0.7rem 3rem;
+    border: 0.1rem solid rgb(49, 81, 198);
+    border-radius: 2rem;
+    color: rgb(49, 75, 137);
+    font-size: 1rem;
+    
+}
+.arrow{
+    display: flex;
+    padding: 1rem 1.2rem;
+}
+
+.hero-fourth{
+    width: 100%;
+    padding: 1.5rem 1.5rem;
+    background-color: rgb(234, 245, 180);
+    padding-bottom: 2rem;
+}
+.hero-fourth-1{
+    width: 100%;
+    
+}
+.hero-fourth-1 img{
+    width: 100%;
+    padding: 0.5rem 0.5rem;
+}
+.hero-fourth-2 {
+    width: 100%;
+}
+.hero-fourth-2 h3 {
+    font-size: 1.5rem;
+    font-weight: 200;
+    padding-top: 1.5rem;
+}
+.hero-fourth-2 h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-top: 1.5rem;
+}
+.hero-fourth-2 h4 {
+    font-size: 1.27rem;
+    font-weight: 300;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.hero-fourth-2 button {
+    font-size: 1.27rem;
+    font-weight: 300;
+    padding: 0.7rem 2.5rem;
+    background-color: blue;
+    color: white;
+    border-radius: 2rem;
+}
+
+/* fifth */
+
+.fifth-hero{
+    width: 100%;
+    padding: 1.5rem 1.5rem;
+    background-color: rgb(166, 245, 144);
+    padding-bottom: 2rem;
+}
+.fifth-hero-1{
+    width: 100%;
+    
+}
+.fifth-hero-1 img{
+    width: 100%;
+    padding: 0.5rem 0.5rem;
+}
+.fifth-hero-2 {
+    width: 100%;
+}
+.fifth-hero-2 h3 {
+    font-size: 1.5rem;
+    font-weight: 200;
+    padding-top: 1.5rem;
+}
+.fifth-hero-2 h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-top: 1.5rem;
+}
+.fifth-hero-2 h4 {
+    font-size: 1.27rem;
+    font-weight: 300;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.fifth-hero button {
+    font-size: 1.27rem;
+    font-weight: 300;
+    padding: 0.7rem 2.5rem;
+    background-color: blue;
+    color: white;
+    border-radius: 2rem;
+}
+
+/* sixth */
+
+.sixth-hero{
+    width: 100%;
+    padding: 1.5rem 1.5rem;
+    background-color: rgb(188, 243, 71);
+    padding-bottom: 2rem;
+}
+.sixth-hero-1{
+    width: 100%;
+    
+}
+.sixth-hero-1 img{
+    width: 100%;
+    padding: 0.5rem 0.5rem;
+}
+.sixth-hero-2 {
+    width: 100%;
+}
+.sixth-hero-2 h3 {
+    font-size: 1.5rem;
+    font-weight: 200;
+    padding-top: 1.5rem;
+}
+.sixth-hero-2 h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    padding-top: 1.5rem;
+}
+.sixth-hero-2 h4 {
+    font-size: 1.27rem;
+    font-weight: 300;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.sixth-hero button {
+    font-size: 1.27rem;
+    font-weight: 300;
+    padding: 0.7rem 2.5rem;
+    background-color: blue;
+    color: white;
+    border-radius: 2rem;
+}
+
+
+.part-main{
+    width: 100%;
+    padding: 2rem 2rem;
+}
+.last-part{
+    width: 100%;
+    background-color: #042449;
+    padding: 3.5rem 2.4rem;
+    border-radius: 3rem;
+}
+.last-part h1{
+    color: white;
+    padding-top: 2rem;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+.last-part p{
+    color: white;
+    padding-top: 1.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+.last-btn{
+    padding-top: 1.5rem;
+    display: flex;
+    gap: 1rem;
+}
+.last-btn button{
+    color: rgb(7, 182, 241);
+    background-color: white;
+    padding: 0.5rem 3rem;
+    border-radius: 2rem;
+}
+.last-read{
+    display: flex;
+    gap: .5rem;
+}
+.last-read h5{
+    color: white;
+}
+.last-read i{
+    color: white;
+}
+
+.footer{
+    width: 100%;
+    background-color: beige;
+    padding: 3rem 4rem;
+    padding-bottom: 3rem;
+}
+.footer2{
+    padding-top: 2rem;
+}
+.footer2 h4{
+    padding-top: 1rem;
+    font-weight: 600;
+}
+.footer2 h6{
+    padding-top: 1rem;
+    font-size: 1rem;
+    font-weight: 100;
+}
+.footer-icons{
+    padding: 3rem 4rem;
+    border-bottom: .1rem solid grey;
+}
+.final-part{
+    text-align: center;
+    padding: 3rem 4rem;
+}
+.final-part p{
+    font-size: 1rem;
+    font-weight: 300;
+}
+.last-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 1rem;
+    gap: 1rem;
+}
+
+
+@media (min-width: 1024px){
+    .hero {
+        width: 100%;
+    }
+    .hero-main{
+        display: flex;
+        flex-direction: row-reverse;
+    }
+
+    .hero1 {
+        display: flex;
+        width: 50%;
+        /* background-color: #b9d7f79d; */
+        /* background-color: red; */
+    }
+    .hero1 img{
+        width: 100%;
+        object-fit: cover;
+    }
+    .hero-text{
+        width: 50%;
+    }
+    .hero-text h1{
+        width: 100%;
+        text-align: center;
+        font-size: 5rem;
+        line-height: 4rem;
+        padding-top: 9rem;
+    }
+
+    .hero-part{
+        width: 100%;
+        /* background-color: violet; */
+    }
+    .hero-part h1{
+        font-size: 3rem;
+        text-align: center;
+        padding: 5rem 3rem;
+
+    }
+    .hero-second{
+        width: 100%;
+        padding: 1rem 1rem;
+    }
+    .hero-sec-1{
+        display: flex;
+        /* background-color: aqua; */
+        gap: 1rem;
+        padding: 3rem 6rem;
+    }
+    .hero-sec {
+        width: 100%;
+        border-top: 0.3rem solid grey;
+        
+    }
+
+    .hero-sec h1{
+        font-size: 1.8rem;
+        padding-top: 1rem;
+    }
+    .hero-sec h4{
+        font-size: 1.2rem;
+        padding-top: 1rem;
+        font-weight: 100;
+    }
+
+    .hero-sec-img img{
+        width: 100%;
+        padding: 0.5rem 0.5rem;
+        padding-bottom: 1.5rem;
+    }
+
+    .hero-third {
+        width: 100%;
+        /* background-color: #833ef2; */
+        display: flex;
+        flex-direction: row-reverse;
+    }
+    .hero-third-1 {
+        width: 50%;
+        /* background-color: rgb(14, 8, 21); */
+        padding: 6rem 6rem;
+    }
+    .hero-third-1 img{
+        width: 100%;
+        padding: 0.5rem 0.5rem;
+        
+    }
+    .hero-third-2{
+        width: 50%;
+        padding-top: 15rem;
+        padding-left: 6rem;
+        /* background-color: rgb(210, 51, 51); */
+    }
+
+    .hero-third-2 h2{
+        padding-top: 1rem;
+        font-size: 2rem;
+        font-weight: 300;
+    }
+    .hero-third-2 h1{
+        padding-top: 1rem;
+        font-size: 3rem;
+        font-weight: 600;
+    }
+    .hero-third-2 h3{
+        padding-top: 1rem;
+        font-size: 1.8rem;
+        font-weight: 100;
+        padding-bottom: 1rem;
+    }
+    .hero-third-1 h3{
+        width: 100%;
+    }
+    .btn button{
+        padding: 0.7rem 3rem;
+        border: 0.1rem solid rgb(49, 81, 198);
+        border-radius: 2rem;
+        color: rgb(49, 75, 137);
+        font-size: 1rem;
+        
+    }
+    .arrow{
+        display: flex;
+        padding: 1rem 1.2rem;
+    }
+
+    .hero-fourth{
+        width: 100%;
+        padding: 1.5rem 1.5rem;
+        background-color: rgb(234, 245, 180);
+        padding-bottom: 2rem;
+        display: flex;
+    }
+    .hero-fourth-1{
+        width: 50%;
+        padding-top: 2rem;
+        
+    
+    }
+    .hero-fourth-1 img{
+        width: 100%;
+        padding: 0.5rem 0.5rem;
+        
+    }
+    .hero-fourth-2 {
+        width: 100%;
+        padding: 4rem 4rem;
+        padding-left: 10rem;
+    }
+    .hero-fourth-2 h3 {
+        font-size: 1.5rem;
+        font-weight: 200;
+        padding-top: 1.5rem;
+    }
+    .hero-fourth-2 h1 {
+        font-size: 2rem;
+        font-weight: 600;
+        padding-top: 1.5rem;
+    }
+    .hero-fourth-2 h4 {
+        font-size: 1.27rem;
+        font-weight: 300;
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+        padding-right: 10rem;
+    }
+    .hero-fourth-2 button {
+        font-size: 1.27rem;
+        font-weight: 300;
+        padding: 0.7rem 2.5rem;
+        background-color: blue;
+        color: white;
+        border-radius: 2rem;
+    }
+
+    /* fifth */
+    .fifth-hero{
+        width: 100%;
+        padding: 1.5rem 1.5rem;
+        background-color: rgb(234, 245, 180);
+        padding-bottom: 2rem;
+        display: flex;
+        flex-direction: row-reverse;
+    }
+    .fifth-hero-1{
+        width: 50%;
+        padding-top: 2rem;
+        
+    
+    }
+    .fifth-hero-1 img{
+        width: 100%;
+        padding: 0.5rem 0.5rem;
+        
+    }
+    .fifth-hero-2 {
+        width: 100%;
+        padding: 4rem 4rem;
+        padding-left: 10rem;
+    }
+    .fifth-hero-2 h3 {
+        font-size: 1.5rem;
+        font-weight: 200;
+        padding-top: 1.5rem;
+    }
+    .fifth-hero-2 h1 {
+        font-size: 2rem;
+        font-weight: 600;
+        padding-top: 1.5rem;
+    }
+    .fifth-hero-2 h4 {
+        font-size: 1.27rem;
+        font-weight: 300;
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+        padding-right: 10rem;
+    }
+    .fifth-hero-2 button {
+        font-size: 1.27rem;
+        font-weight: 300;
+        padding: 0.7rem 2.5rem;
+        background-color: blue;
+        color: white;
+        border-radius: 2rem;
+    }
+
+    /* sixth */
+
+    .sixth-hero{
+        width: 100%;
+        padding: 1.5rem 1.5rem;
+        background-color: rgb(201, 246, 112);
+        padding-bottom: 2rem;
+        display: flex;
+    }
+    .sixth-hero-1{
+        width: 50%;
+        padding-top: 2rem;
+        
+    
+    }
+    .sixth-hero-1 img{
+        width: 100%;
+        padding: 0.5rem 0.5rem;
+        
+    }
+    .sixth-hero-2 {
+        width: 100%;
+        padding: 4rem 4rem;
+        padding-left: 10rem;
+    }
+    .sixth-hero-2 h3 {
+        font-size: 1.5rem;
+        font-weight: 200;
+        padding-top: 1.5rem;
+    }
+    .sixth-hero-2 h1 {
+        font-size: 2rem;
+        font-weight: 600;
+        padding-top: 1.5rem;
+    }
+    .sixth-hero-2 h4 {
+        font-size: 1.27rem;
+        font-weight: 300;
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+        padding-right: 10rem;
+    }
+    .sixth-hero-2 button {
+        font-size: 1.27rem;
+        font-weight: 300;
+        padding: 0.7rem 2.5rem;
+        background-color: blue;
+        color: white;
+        border-radius: 2rem;
+    }
+
+    .footer{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .footer1{
+        width: 40%;
+        /* background-color: black; */
+        padding-top: 2rem;
+    }
+
+    .middle-footer{
+        width: 60%;
+        /* background-color: rgb(248, 41, 41); */
+        display: flex;
+        justify-content: space-evenly;
+    }
+    .final-part{
+        text-align: center;
+        padding: 3rem 4rem;
+
+    }
+
+}
